@@ -3,7 +3,7 @@
 // 1) console.firebase.google.com adresinden ücretsiz proje aç.
 // 2) Realtime Database -> Create Database (Test Mode seç).
 // 3) Verilen URL'yi aşağıdaki tırnakların içine yapıştır:
-const FIREBASE_DB_URL = ""; 
+const FIREBASE_DB_URL = "https://console.firebase.google.com/project/masabasi-c386e/database/masabasi-c386e-default-rtdb/data/~2F"; 
 // Örnek: "https://masabasi-default-rtdb.europe-west1.firebasedatabase.app"
 // =========================================================================
 
